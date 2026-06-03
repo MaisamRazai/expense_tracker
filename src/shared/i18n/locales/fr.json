@@ -1,0 +1,74 @@
+{
+  "common": {
+    "appName": "Suivi des dépenses",
+    "signOut": "Se déconnecter",
+    "language": "Langue",
+    "languages": { "en": "English", "fr": "Français", "es": "Español" }
+  },
+  "nav": {
+    "expenses": "Dépenses",
+    "settings": "Paramètres"
+  },
+  "auth": {
+    "title": "Connexion",
+    "subtitle": "Bon retour. Connectez-vous pour continuer.",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "signingIn": "Connexion…",
+    "demoHint": "Démo : utilisez n'importe quel e-mail et un mot de passe d'au moins 4 caractères.",
+    "errorInvalidEmail": "Saisissez une adresse e-mail valide.",
+    "errorPassword": "Le mot de passe doit comporter au moins 4 caractères.",
+    "errorFailed": "Échec de la connexion. Vérifiez vos identifiants."
+  },
+  "expenses": {
+    "title": "Dépenses",
+    "subtitle": "Suivez vos dépenses et voyez où va votre argent.",
+    "addExpense": "Ajouter une dépense",
+    "fieldDescription": "Description",
+    "fieldAmount": "Montant",
+    "fieldCategory": "Catégorie",
+    "fieldDate": "Date",
+    "add": "Ajouter",
+    "errorDescriptionRequired": "Obligatoire",
+    "errorAmount": "Saisissez un montant supérieur à 0",
+    "summaryTotal": "Total dépensé",
+    "summaryMonth": "Ce mois-ci",
+    "summaryCount": "Transactions",
+    "summaryAverage": "Moyenne",
+    "listTitle": "Dépenses",
+    "search": "Rechercher",
+    "filterAll": "Toutes",
+    "colDescription": "Description",
+    "colCategory": "Catégorie",
+    "colDate": "Date",
+    "colAmount": "Montant",
+    "delete": "Supprimer",
+    "emptyNoneTitle": "Aucune dépense pour l'instant",
+    "emptyNoneDesc": "Ajoutez votre première dépense ci-dessus.",
+    "emptyNoMatchTitle": "Aucune dépense correspondante",
+    "emptyNoMatchDesc": "Essayez d'ajuster votre recherche ou le filtre de catégorie.",
+    "chartTitle": "Par catégorie",
+    "chartNoData": "Aucune donnée pour l'instant",
+    "categories": {
+      "Food": "Alimentation",
+      "Transport": "Transport",
+      "Housing": "Logement",
+      "Utilities": "Charges",
+      "Entertainment": "Loisirs",
+      "Health": "Santé",
+      "Shopping": "Achats",
+      "Other": "Autre"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Configuration de l'application.",
+    "dataSource": "Source de données",
+    "backend": "Backend",
+    "backendLocal": "Navigateur (localStorage)",
+    "backendApi": "API REST",
+    "apiBaseUrl": "URL de base de l'API",
+    "notConfigured": "Non configuré"
+  }
+}

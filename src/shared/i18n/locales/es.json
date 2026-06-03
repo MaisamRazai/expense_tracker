@@ -1,0 +1,74 @@
+{
+  "common": {
+    "appName": "Control de gastos",
+    "signOut": "Cerrar sesión",
+    "language": "Idioma",
+    "languages": { "en": "English", "fr": "Français", "es": "Español" }
+  },
+  "nav": {
+    "expenses": "Gastos",
+    "settings": "Ajustes"
+  },
+  "auth": {
+    "title": "Iniciar sesión",
+    "subtitle": "Bienvenido de nuevo. Inicia sesión para continuar.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "signIn": "Iniciar sesión",
+    "signingIn": "Iniciando sesión…",
+    "demoHint": "Demo: usa cualquier correo y una contraseña de 4+ caracteres.",
+    "errorInvalidEmail": "Introduce un correo electrónico válido.",
+    "errorPassword": "La contraseña debe tener al menos 4 caracteres.",
+    "errorFailed": "Error al iniciar sesión. Comprueba tus credenciales."
+  },
+  "expenses": {
+    "title": "Gastos",
+    "subtitle": "Controla tus gastos y mira a dónde va tu dinero.",
+    "addExpense": "Añadir gasto",
+    "fieldDescription": "Descripción",
+    "fieldAmount": "Importe",
+    "fieldCategory": "Categoría",
+    "fieldDate": "Fecha",
+    "add": "Añadir",
+    "errorDescriptionRequired": "Obligatorio",
+    "errorAmount": "Introduce un importe mayor que 0",
+    "summaryTotal": "Total gastado",
+    "summaryMonth": "Este mes",
+    "summaryCount": "Transacciones",
+    "summaryAverage": "Promedio",
+    "listTitle": "Gastos",
+    "search": "Buscar",
+    "filterAll": "Todas",
+    "colDescription": "Descripción",
+    "colCategory": "Categoría",
+    "colDate": "Fecha",
+    "colAmount": "Importe",
+    "delete": "Eliminar",
+    "emptyNoneTitle": "Aún no hay gastos",
+    "emptyNoneDesc": "Añade el primero arriba.",
+    "emptyNoMatchTitle": "No hay gastos coincidentes",
+    "emptyNoMatchDesc": "Prueba a ajustar la búsqueda o el filtro de categoría.",
+    "chartTitle": "Por categoría",
+    "chartNoData": "Aún no hay datos",
+    "categories": {
+      "Food": "Comida",
+      "Transport": "Transporte",
+      "Housing": "Vivienda",
+      "Utilities": "Servicios",
+      "Entertainment": "Ocio",
+      "Health": "Salud",
+      "Shopping": "Compras",
+      "Other": "Otros"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "subtitle": "Configuración de la aplicación.",
+    "dataSource": "Origen de datos",
+    "backend": "Backend",
+    "backendLocal": "Navegador (localStorage)",
+    "backendApi": "API REST",
+    "apiBaseUrl": "URL base de la API",
+    "notConfigured": "No configurado"
+  }
+}

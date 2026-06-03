@@ -1,0 +1,74 @@
+{
+  "common": {
+    "appName": "Expense Tracker",
+    "signOut": "Sign out",
+    "language": "Language",
+    "languages": { "en": "English", "fr": "Français", "es": "Español" }
+  },
+  "nav": {
+    "expenses": "Expenses",
+    "settings": "Settings"
+  },
+  "auth": {
+    "title": "Sign in",
+    "subtitle": "Welcome back. Sign in to continue.",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "demoHint": "Demo: use any email and a password of 4+ characters.",
+    "errorInvalidEmail": "Enter a valid email address.",
+    "errorPassword": "Password must be at least 4 characters.",
+    "errorFailed": "Sign in failed. Check your credentials."
+  },
+  "expenses": {
+    "title": "Expenses",
+    "subtitle": "Track spending and see where your money goes.",
+    "addExpense": "Add expense",
+    "fieldDescription": "Description",
+    "fieldAmount": "Amount",
+    "fieldCategory": "Category",
+    "fieldDate": "Date",
+    "add": "Add",
+    "errorDescriptionRequired": "Required",
+    "errorAmount": "Enter an amount greater than 0",
+    "summaryTotal": "Total spent",
+    "summaryMonth": "This month",
+    "summaryCount": "Transactions",
+    "summaryAverage": "Average",
+    "listTitle": "Expenses",
+    "search": "Search",
+    "filterAll": "All",
+    "colDescription": "Description",
+    "colCategory": "Category",
+    "colDate": "Date",
+    "colAmount": "Amount",
+    "delete": "Delete",
+    "emptyNoneTitle": "No expenses yet",
+    "emptyNoneDesc": "Add your first one above.",
+    "emptyNoMatchTitle": "No matching expenses",
+    "emptyNoMatchDesc": "Try adjusting your search or category filter.",
+    "chartTitle": "By category",
+    "chartNoData": "No data yet",
+    "categories": {
+      "Food": "Food",
+      "Transport": "Transport",
+      "Housing": "Housing",
+      "Utilities": "Utilities",
+      "Entertainment": "Entertainment",
+      "Health": "Health",
+      "Shopping": "Shopping",
+      "Other": "Other"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Application configuration.",
+    "dataSource": "Data source",
+    "backend": "Backend",
+    "backendLocal": "Browser (localStorage)",
+    "backendApi": "REST API",
+    "apiBaseUrl": "API base URL",
+    "notConfigured": "Not configured"
+  }
+}
